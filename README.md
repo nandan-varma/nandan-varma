@@ -11,10 +11,16 @@
 
 ### About
 
-- 🎓 M.S. Computer Science, Seattle University
-- 💼 Software Engineer Intern @ Highspot — shipped LLM tool-calling features to production
-- 🛠️ Currently building **Sigrun**, a seL4-style capability-based microkernel in Rust
-- 🎮 Also builds chess engines mostly to justify losing at chess
+```ts
+const nandan = {
+  role: "Systems & AI Engineer",
+  location: "Seattle, WA",
+  education: "M.S. Computer Science @ Seattle University",
+  experience: "Software Engineer Intern @ Highspot",
+  focus: ["operating systems", "compilers", "distributed systems", "applied ML"],
+  philosophy: "if I can't build it from scratch, I don't understand it yet",
+} as const;
+```
 
 ### Featured projects
 
@@ -41,10 +47,4 @@ More at [nandan.fyi/projects](https://www.nandan.fyi/projects)
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-</p>
-
-### GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nandan-varma&theme=tokyonight_duo&hide_border=true" alt="Streak stats"/>
 </p>
