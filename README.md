@@ -33,7 +33,6 @@ const nandan = {
 
 | Project | What it is |
 |:--------|:-----------|
-| [**Sigrun**](https://github.com/nandan-varma/sigrun) | Capability-based microkernel OS in Rust, modeled on seL4 — boots in QEMU and runs a real ring-3 process over `SYSCALL`/`SYSRET` |
 | [**Fexer**](https://github.com/nandan-varma/fexer) | Professional iOS camera app — real-time Core Image + Metal rendering pipeline, manual exposure controls, 21 live color grades |
 | [**Nemesis**](https://github.com/nandan-varma/nemesis) | AlphaZero-style chess engine — 12.4M-parameter ResNet + MCTS, trained on 3.8M elite games, no Stockfish involved |
 | [**PushStack**](https://github.com/nandan-varma/pushstack) | Self-hosted Git platform — a real Git smart-HTTP server on Cloudflare R2, with two extracted npm packages |
