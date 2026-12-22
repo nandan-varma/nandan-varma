@@ -11,15 +11,6 @@ Software engineer building developer tools, data platforms and systems software.
 - **[Crosswind](https://github.com/nandan-varma/crosswind)** — Runs Linux apps on macOS in a lightweight VM with 1.6 ms median input latency.
 - **[MarsOS](https://github.com/nandan-varma/mars)** — Hobby operating system in C with UEFI boot, a window manager and a FAT VFS.
 
-## Open source
-
-Merged PRs:
-
-- [apple/swift-openapi-generator #971](https://github.com/apple/swift-openapi-generator/pull/971) — Add a JSON Schema for the configuration file
-- [apple/swift-openapi-runtime #223](https://github.com/apple/swift-openapi-runtime/pull/223) — Decode `+` as a space in query items
-- [apple/swift-openapi-runtime #227](https://github.com/apple/swift-openapi-runtime/pull/227) — Split space escaping configuration into encoding and decoding
-- [isomorphic-git/isomorphic-git #2450](https://github.com/isomorphic-git/isomorphic-git/pull/2450) — Peel annotated tags to commits in checkout, branch, merge and commit
-
 ## Contact
 
 [nandan.fyi](https://nandan.fyi) · [LinkedIn](https://linkedin.com/in/nandanvarma)
